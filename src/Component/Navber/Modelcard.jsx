@@ -1,9 +1,10 @@
 import React, { useState } from "react";
 
-const Modelcard = ({ model }) => {
+const Modelcard = ({ model, carts,setcarts }) => {
  const [issubsribe, setissubsribe] = useState(false);
  const handlesubscription =()=>{
     setissubsribe(true);
+    setcarts([...carts, model]);
 
  }
   return (
